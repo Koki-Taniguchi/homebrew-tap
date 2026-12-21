@@ -1,10 +1,10 @@
 class Gomutator < Formula
   desc "Mutation testing tool for Go"
   homepage "https://github.com/Koki-Taniguchi/gomutator"
-  url "https://github.com/Koki-Taniguchi/gomutator/archive/076defbd16295ff3f7b08a3de04c64cfb373ffc9.tar.gz"
-  version "0.1.1"
-  sha256 "794cd3880d86a3012c0f66ed2c757adf6569d1cf564a409818205673d6c4b50e"
+  url "https://github.com/Koki-Taniguchi/gomutator/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "55d8d706ea16a81cd3246f5dbd69f8c0b2ffc67e6f06381d1c8eb30a3488fb44"
   license "BSD-3-Clause"
+  revision 1
 
   depends_on "go"
 
