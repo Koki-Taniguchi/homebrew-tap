@@ -1,26 +1,26 @@
 class Hive < Formula
   desc "Zero-dependency Go terminal orchestrator for Claude Code, Codex, Antigravity, Pi & ACP agents"
   homepage "https://github.com/Koki-Taniguchi/hive"
-  version "0.2.12"
+  version "0.2.13"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.12/hive_v0.2.12_darwin_arm64.tar.gz"
-      sha256 "97a91145e0c040d62c7ccfff3e29ef3fac165c7b112831f62a79e74d9b82f306"
+      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.13/hive_v0.2.13_darwin_arm64.tar.gz"
+      sha256 "2571837822e68418d495e66ca0e271bf6ec218182abb001c8d864f2debc758fd"
     else
-      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.12/hive_v0.2.12_darwin_amd64.tar.gz"
-      sha256 "df91bfa3a99b138913c12558df40bee7d9d01bda283385e7bfb12797f1f98895"
+      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.13/hive_v0.2.13_darwin_amd64.tar.gz"
+      sha256 "a50728717e4e5661e1894db367a616e91dfa37782d140bd10bdd057a003baaef"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.12/hive_v0.2.12_linux_arm64.tar.gz"
-      sha256 "7feb09cd40d645d8a132f34bd646b93178e1f807b2f8494944ec83126bec6177"
+      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.13/hive_v0.2.13_linux_arm64.tar.gz"
+      sha256 "75b5a5d0f6f4d808ac26bcd788f5a073df2ed3135f8cc8fc61e0a0293a553a60"
     else
-      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.12/hive_v0.2.12_linux_amd64.tar.gz"
-      sha256 "7b1949bc58a3ccdb1a3e2fb97d2839464260964020f9cb7ea937d969e36ba869"
+      url "https://github.com/Koki-Taniguchi/hive/releases/download/v0.2.13/hive_v0.2.13_linux_amd64.tar.gz"
+      sha256 "fc89fec0ec97bf69603654e19a417ff57ccdb8f74c15ed09f7df1ea1a5ae888d"
     end
   end
 
@@ -29,6 +29,6 @@ class Hive < Formula
   end
 
   test do
-    assert_match "hive 0.2.12", shell_output("#{bin}/hive --version")
+    assert_match "hive 0.2.13", shell_output("#{bin}/hive --version")
   end
 end
